@@ -1,7 +1,7 @@
 import { cn } from "cn";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import { AppQueryProvider } from "./app-query-provider";
+import { AppQueryProvider } from "@/providers/app-query-provider";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
