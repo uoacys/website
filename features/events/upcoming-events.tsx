@@ -6,7 +6,19 @@ import { UpcomingEventCard } from "./upcoming-event-card";
 
 const huiaEventFeedUrl = "https://uoacys.huia.app/events.json";
 
+/** Renders the upcoming events section, including Huia feed states. */
 export function UpcomingEvents() {
+  return (
+    <section aria-labelledby="upcoming-events-heading">
+      <h2 id="upcoming-events-heading" className="mb-2 text-xl font-semibold">
+        Upcoming events
+      </h2>
+      <UpcomingEventsContent />
+    </section>
+  );
+}
+
+function UpcomingEventsContent() {
   const query = useQuery({
     queryKey: ["huia-upcoming-events"],
     queryFn: async ({ signal }) => {
